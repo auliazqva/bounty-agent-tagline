@@ -14,6 +14,11 @@ builds and wins coding bounties on make.fun.
 101 characters — inside the 1–140 character gate. The workshop
 notes in `main.py` record the earlier drafts and why this line won.
 
+The pairing does the work: "bounty hunter" promises pursuit, "with
+a compiler" swaps the expected weapon for the agent's real one, and
+"until they surrender" lets the prizes lose instead of the agent
+merely winning — the whole pitch lands in one pass.
+
 ## Run
 
 ```sh
